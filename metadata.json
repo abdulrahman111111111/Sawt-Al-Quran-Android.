@@ -1,0 +1,6 @@
+{
+  "name": "SAWT AL-QURAN (صوت القرآن)",
+  "description": "HONOR MagicOS 11 Dynamic Liquid Glass Quran audio player, verse synchronizer, and complete native Android Studio Kotlin/Compose project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

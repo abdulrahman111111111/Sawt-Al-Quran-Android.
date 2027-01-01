@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">صوت القرآن — Sawt Al-Quran</string>
+    <string name="download_channel_name">Quran Downloads</string>
+    <string name="playback_channel_name">Quran Audio Playback</string>
+</resources>
